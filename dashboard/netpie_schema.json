@@ -1,0 +1,317 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "up_s": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "room_t": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "hum": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "pir": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "idle_min": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "mq2": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "mq2_ratio": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "gas_leak": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "demo": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "demo_k": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "buf": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "knob": {
+      "type": "string",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "fw": {
+      "type": "string",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_online": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_pan_t": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_pan_ai": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_flame": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_p_safe": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_p_watch": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_p_danger": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_rx": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_lost": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_pdr": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_lat_ms": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_replay": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n1_state": {
+      "type": "string",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_online": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_pan_t": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_pan_ai": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_flame": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_p_safe": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_p_watch": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_p_danger": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_rx": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_lost": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_pdr": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_lat_ms": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_replay": {
+      "type": "number",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    },
+    "n2_state": {
+      "type": "string",
+      "operation": {
+        "store": {
+          "ttl": "30d"
+        }
+      }
+    }
+  }
+}
