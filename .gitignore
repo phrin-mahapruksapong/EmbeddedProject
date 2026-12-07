@@ -1,0 +1,13 @@
+# secrets - never commit
+gateway/secrets.h
+tools/secrets.env
+# local Python environment
+.venv/
+__pycache__/
+# build output
+build/
+*.bin
+*.elf
+# generated data (re-create with the scripts; keep ml/data/sessions if you want it in the repo)
+ml/edge_impulse/
+ml/mock/edge_impulse/

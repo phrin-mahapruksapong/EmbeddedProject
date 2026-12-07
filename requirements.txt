@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+pyserial
+paho-mqtt
+matplotlib

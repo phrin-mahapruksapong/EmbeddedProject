@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "allow_edit": true,
+  "plugins": [],
+  "panes": [
+    {
+      "id": "z1atxz",
+      "width": 1,
+      "row": {
+        "1": 1,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 1
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "urnj4y",
+          "type": "text_widget",
+          "settings": {
+            "title": "Burner 1",
+            "size": "big",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n1_state\"] + \"  |  \" + Number(#[\"stove-gateway\"][\"shadow\"][\"n1_pan_t\"]).toFixed(1) + \" °C\"",
+            "sparkline": false,
+            "animate": true,
+            "id": "urnj4y"
+          }
+        },
+        {
+          "id": "zbvs97",
+          "type": "indicator",
+          "settings": {
+            "title": "Burner 1 status light",
+            "oncolor": "#757575",
+            "var_oncolor": "({\"SAFE\":\"#2e7d32\",\"WATCH\":\"#ef6c00\",\"DANGER\":\"#d50000\",\"OFFLINE\":\"#424242\",\"SENSOR_ERR\":\"#6a1b9a\"}[#[\"stove-gateway\"][\"shadow\"][\"n1_state\"]] || \"#9e9e9e\")",
+            "offcolor": "#757575",
+            "var_offcolor": null,
+            "value": "1",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "green = SAFE, orange = WATCH, red = DANGER",
+            "off_text": "-",
+            "id": "zbvs97"
+          }
+        },
+        {
+          "id": "fl1a01",
+          "type": "indicator",
+          "settings": {
+            "title": "Burner 1 flame",
+            "oncolor": "#ff6d00",
+            "var_oncolor": null,
+            "offcolor": "#757575",
+            "var_offcolor": null,
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n1_flame\"]",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "Flame ON",
+            "off_text": "No flame",
+            "id": "fl1a01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5m13aa",
+      "width": 1,
+      "row": {
+        "1": 7,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 2
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "watbnf",
+          "type": "text_widget",
+          "settings": {
+            "title": "Burner 2",
+            "size": "big",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n2_state\"] + \"  |  \" + Number(#[\"stove-gateway\"][\"shadow\"][\"n2_pan_t\"]).toFixed(1) + \" °C\"",
+            "sparkline": false,
+            "animate": true,
+            "id": "watbnf"
+          }
+        },
+        {
+          "id": "z79nw1",
+          "type": "indicator",
+          "settings": {
+            "title": "Burner 2 status light",
+            "oncolor": "#757575",
+            "var_oncolor": "({\"SAFE\":\"#2e7d32\",\"WATCH\":\"#ef6c00\",\"DANGER\":\"#d50000\",\"OFFLINE\":\"#424242\",\"SENSOR_ERR\":\"#6a1b9a\"}[#[\"stove-gateway\"][\"shadow\"][\"n2_state\"]] || \"#9e9e9e\")",
+            "offcolor": "#757575",
+            "var_offcolor": null,
+            "value": "1",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "green = SAFE, orange = WATCH, red = DANGER",
+            "off_text": "-",
+            "id": "z79nw1"
+          }
+        },
+        {
+          "id": "fl2a02",
+          "type": "indicator",
+          "settings": {
+            "title": "Burner 2 flame",
+            "oncolor": "#ff6d00",
+            "var_oncolor": null,
+            "offcolor": "#757575",
+            "var_offcolor": null,
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n2_flame\"]",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "Flame ON",
+            "off_text": "No flame",
+            "id": "fl2a02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d4cbh6",
+      "width": 1,
+      "row": {
+        "1": 13,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 3
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "wxhpen",
+          "type": "indicator",
+          "settings": {
+            "title": "Gas leak",
+            "oncolor": "#d50000",
+            "var_oncolor": null,
+            "offcolor": "#2e7d32",
+            "var_offcolor": null,
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"gas_leak\"]",
+            "blinking": true,
+            "blinkfrequency": "1",
+            "on_text": "LEAK!",
+            "off_text": "No leak",
+            "id": "wxhpen"
+          }
+        },
+        {
+          "id": "034dyp",
+          "type": "indicator",
+          "settings": {
+            "title": "Node 1",
+            "oncolor": "#64dd17",
+            "var_oncolor": null,
+            "offcolor": "#d50000",
+            "var_offcolor": null,
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n1_online\"]",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "Online",
+            "off_text": "Offline",
+            "id": "034dyp"
+          }
+        },
+        {
+          "id": "pjze3z",
+          "type": "indicator",
+          "settings": {
+            "title": "Node 2",
+            "oncolor": "#64dd17",
+            "var_oncolor": null,
+            "offcolor": "#d50000",
+            "var_offcolor": null,
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n2_online\"]",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "Online",
+            "off_text": "Offline",
+            "id": "pjze3z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "etow90",
+      "width": 1,
+      "row": {
+        "1": 21,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 4
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "l4iwi1",
+          "type": "Chart",
+          "settings": {
+            "title": "Burner 2 pan temperature",
+            "datasource": "#[\"stove-gateway\"][\"feed\"][\"n2_pan_t\"]",
+            "filter": "",
+            "query_range": "1d",
+            "stricttimerange": false,
+            "mode": "normal",
+            "type": "line",
+            "xaxis": "time",
+            "yaxis": "°C",
+            "yzero": false,
+            "marker": false,
+            "colors": "",
+            "totalyaxis": 1,
+            "height_block": 3,
+            "id": "l4iwi1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7br9o8",
+      "width": 1,
+      "row": {
+        "1": 29,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 5
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "46xawv",
+          "type": "gauge",
+          "settings": {
+            "title": "Burner 1 AI danger (%)",
+            "value": "Math.round(#[\"stove-gateway\"][\"shadow\"][\"n1_p_danger\"] * 100)",
+            "min_value": 0,
+            "max_value": 100,
+            "decimal": 0,
+            "human_friendly": true,
+            "rangeonpercent": false,
+            "id": "46xawv"
+          }
+        },
+        {
+          "id": "tnqvro",
+          "type": "gauge",
+          "settings": {
+            "title": "Burner 2 AI danger (%)",
+            "value": "Math.round(#[\"stove-gateway\"][\"shadow\"][\"n2_p_danger\"] * 100)",
+            "min_value": 0,
+            "max_value": 100,
+            "decimal": 0,
+            "human_friendly": true,
+            "rangeonpercent": false,
+            "id": "tnqvro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "70end9",
+      "width": 1,
+      "row": {
+        "1": 39,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 6
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "pid8gc",
+          "type": "text_widget",
+          "settings": {
+            "title": "Main gas valve (both burners)",
+            "size": "regular",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"knob\"]",
+            "sparkline": false,
+            "animate": true,
+            "id": "pid8gc"
+          }
+        },
+        {
+          "id": "72b5v0",
+          "type": "indicator",
+          "settings": {
+            "title": "Valve light",
+            "oncolor": "#757575",
+            "var_oncolor": "({\"ON\":\"#2e7d32\",\"MOVING\":\"#ef6c00\",\"OFF\":\"#d50000\"}[#[\"stove-gateway\"][\"shadow\"][\"knob\"]] || \"#9e9e9e\")",
+            "offcolor": "#757575",
+            "var_offcolor": null,
+            "value": "1",
+            "blinking": null,
+            "blinkfrequency": "1",
+            "on_text": "green = OPEN, orange = MOVING, red = CLOSED",
+            "off_text": "-",
+            "id": "72b5v0"
+          }
+        },
+        {
+          "id": "5gbymu",
+          "type": "text_widget",
+          "settings": {
+            "title": "Mode",
+            "size": "regular",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"demo\"] == 1 ? \"DEMO ×\" + #[\"stove-gateway\"][\"shadow\"][\"demo_k\"] : \"Normal\"",
+            "sparkline": false,
+            "animate": true,
+            "id": "5gbymu"
+          }
+        },
+        {
+          "id": "tcoain",
+          "type": "text_widget",
+          "settings": {
+            "title": "Person seen (PIR)",
+            "size": "regular",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"pir\"] == 1 ? \"Yes\" : \"No - idle \" + Number(#[\"stove-gateway\"][\"shadow\"][\"idle_min\"]).toFixed(1) + \" min\"",
+            "sparkline": false,
+            "animate": true,
+            "id": "tcoain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "k0egfs",
+      "width": 1,
+      "row": {
+        "1": 49,
+        "7": 1
+      },
+      "col": {
+        "1": 1,
+        "7": 7
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "7hofi3",
+          "type": "Chart",
+          "settings": {
+            "title": "Burner 1 pan temperature",
+            "datasource": "#[\"stove-gateway\"][\"feed\"][\"n1_pan_t\"]",
+            "filter": "",
+            "query_range": "1d",
+            "stricttimerange": false,
+            "mode": "normal",
+            "type": "line",
+            "xaxis": "time",
+            "yaxis": "°C",
+            "yzero": false,
+            "marker": false,
+            "colors": "",
+            "totalyaxis": 1,
+            "height_block": 3,
+            "id": "7hofi3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8yp97s",
+      "width": 1,
+      "row": {
+        "1": 57,
+        "7": 6
+      },
+      "col": {
+        "1": 1,
+        "7": 1
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "efg70w",
+          "type": "gauge",
+          "settings": {
+            "title": "Room temperature (°C)",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"room_t\"]",
+            "min_value": 0,
+            "max_value": 60,
+            "decimal": 1,
+            "human_friendly": true,
+            "rangeonpercent": false,
+            "id": "efg70w"
+          }
+        },
+        {
+          "id": "xxqyv9",
+          "type": "gauge",
+          "settings": {
+            "title": "Smoke/gas ratio (leak > 1.6)",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"mq2_ratio\"]",
+            "min_value": 0,
+            "max_value": 3,
+            "decimal": 2,
+            "human_friendly": true,
+            "rangeonpercent": false,
+            "id": "xxqyv9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3tknvn",
+      "width": 1,
+      "row": {
+        "1": 67,
+        "7": 6
+      },
+      "col": {
+        "1": 1,
+        "7": 2
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "id": "yk2r86",
+          "type": "text_widget",
+          "settings": {
+            "title": "Delivery n1 / n2 (%)",
+            "size": "small",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n1_pdr\"] + \" / \" + #[\"stove-gateway\"][\"shadow\"][\"n2_pdr\"]",
+            "sparkline": false,
+            "animate": true,
+            "id": "yk2r86"
+          }
+        },
+        {
+          "id": "ltd6ok",
+          "type": "text_widget",
+          "settings": {
+            "title": "Latency n1 / n2 (ms)",
+            "size": "small",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"n1_lat_ms\"] + \" / \" + #[\"stove-gateway\"][\"shadow\"][\"n2_lat_ms\"]",
+            "sparkline": false,
+            "animate": true,
+            "id": "ltd6ok"
+          }
+        },
+        {
+          "id": "0wbnfk",
+          "type": "text_widget",
+          "settings": {
+            "title": "Offline buffer (msgs)",
+            "size": "small",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"buf\"]",
+            "sparkline": false,
+            "animate": true,
+            "id": "0wbnfk"
+          }
+        },
+        {
+          "id": "k4f3gb",
+          "type": "text_widget",
+          "settings": {
+            "title": "Uptime",
+            "size": "small",
+            "value": "Math.floor(#[\"stove-gateway\"][\"shadow\"][\"up_s\"] / 3600) + \" h \" + Math.floor(#[\"stove-gateway\"][\"shadow\"][\"up_s\"] % 3600 / 60) + \" m\"",
+            "sparkline": false,
+            "animate": true,
+            "id": "k4f3gb"
+          }
+        },
+        {
+          "id": "i1jabl",
+          "type": "text_widget",
+          "settings": {
+            "title": "Firmware",
+            "size": "small",
+            "value": "#[\"stove-gateway\"][\"shadow\"][\"fw\"]",
+            "sparkline": false,
+            "animate": true,
+            "id": "i1jabl"
+          }
+        }
+      ]
+    }
+  ],
+  "datasources": [],
+  "columns": 16
+}
